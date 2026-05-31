@@ -1,0 +1,20 @@
+.grades-controls { display: flex; gap: 1rem; align-items: center; margin-bottom: 1.5rem; }
+.grades-controls select { padding: 0.5rem; border: 1px solid #cbd2d9; border-radius: 6px; font-size: 0.9rem; }
+.grades-stats { display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+.mini-stat {
+  background: #fff; padding: 0.75rem 1.25rem; border-radius: 8px; font-size: 0.85rem;
+  color: #829ab1; box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+.mini-stat span { display: block; font-size: 1.4rem; font-weight: 700; color: #1f7a5c; }
+.grade-form {
+  display: flex; gap: 0.75rem; flex-wrap: wrap; background: #fff; padding: 1.25rem;
+  border-radius: 10px; margin-bottom: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+.grade-form input, .grade-form select {
+  padding: 0.5rem; border: 1px solid #cbd2d9; border-radius: 6px; font-size: 0.9rem;
+}
+.chart-container { background: #fff; padding: 1.25rem; border-radius: 10px; margin-bottom: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+.type-badge {
+  background: #e0f5ee; color: #1f7a5c; padding: 0.2rem 0.6rem; border-radius: 12px;
+  font-size: 0.75rem; text-transform: capitalize;
+}

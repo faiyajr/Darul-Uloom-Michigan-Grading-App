@@ -1,0 +1,27 @@
+.assignments-controls { display: flex; gap: 1rem; align-items: center; margin-bottom: 1.5rem; }
+.assignments-controls select { padding: 0.5rem; border: 1px solid #cbd2d9; border-radius: 6px; font-size: 0.9rem; }
+.assignment-form {
+  display: flex; gap: 0.75rem; flex-wrap: wrap; background: #fff; padding: 1.25rem;
+  border-radius: 10px; margin-bottom: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+.assignment-form input, .assignment-form select {
+  padding: 0.5rem; border: 1px solid #cbd2d9; border-radius: 6px; font-size: 0.9rem;
+}
+.row-actions { display: flex; gap: 0.5rem; }
+.btn-sm { padding: 0.35rem 0.7rem; font-size: 0.8rem; }
+.grading-panel {
+  margin-top: 2rem; background: #fff; border-radius: 10px; padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1); border-top: 4px solid #1f7a5c;
+}
+.grading-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+.grading-header h2 { margin: 0; }
+.grading-max { color: #829ab1; font-size: 0.9rem; }
+.close-btn {
+  margin-left: auto; background: none; border: none; font-size: 1.2rem;
+  cursor: pointer; color: #829ab1;
+}
+.close-btn:hover { color: #102a43; }
+.score-input { width: 80px; padding: 0.4rem; border: 1px solid #cbd2d9; border-radius: 6px; }
+.comment-input { width: 100%; padding: 0.4rem; border: 1px solid #cbd2d9; border-radius: 6px; }
+.grading-footer { display: flex; align-items: center; gap: 1rem; margin-top: 1rem; }
+.save-message { color: #1f7a5c; font-size: 0.9rem; }

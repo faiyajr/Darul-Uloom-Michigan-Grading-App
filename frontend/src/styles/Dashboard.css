@@ -1,0 +1,24 @@
+.dashboard-subtitle { color: #829ab1; margin-bottom: 1.5rem; }
+.stats-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem; margin-bottom: 2rem;
+}
+.stat-card {
+  background: #fff; padding: 1.5rem; border-radius: 10px; text-align: center;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+.stat-value { font-size: 2rem; font-weight: 700; color: #1f7a5c; }
+.stat-label { font-size: 0.85rem; color: #829ab1; margin-top: 0.25rem; }
+.class-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem;
+}
+.class-card {
+  background: #fff; padding: 1.25rem; border-radius: 10px; text-decoration: none;
+  color: inherit; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.15s;
+  border-left: 4px solid #1f7a5c;
+}
+.class-card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
+.class-card h3 { color: #102a43; font-size: 1.05rem; }
+.class-subject { color: #1f7a5c; font-size: 0.85rem; margin: 0.25rem 0; }
+.class-meta { color: #829ab1; font-size: 0.8rem; }
+.class-teacher { color: #627d98; font-size: 0.8rem; margin-top: 0.5rem; }

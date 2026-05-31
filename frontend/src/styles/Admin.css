@@ -1,0 +1,17 @@
+.admin-flash {
+  background: #e0f5ee; color: #1f7a5c; padding: 0.75rem 1rem; border-radius: 8px;
+  margin-bottom: 1rem; font-size: 0.9rem; border-left: 4px solid #1f7a5c;
+}
+.admin-form {
+  background: #fff; padding: 1.5rem; border-radius: 10px; margin-bottom: 2rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+.admin-form h3 { margin-bottom: 1rem; color: #102a43; }
+.admin-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.75rem; margin-bottom: 1rem;
+}
+.admin-form input, .admin-form select {
+  padding: 0.55rem; border: 1px solid #cbd2d9; border-radius: 6px; font-size: 0.9rem; width: 100%;
+}
+.page h3 { margin: 1.5rem 0 0.75rem; color: #243b53; }

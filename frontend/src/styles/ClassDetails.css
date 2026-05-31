@@ -1,0 +1,19 @@
+.class-detail-meta { color: #829ab1; margin-bottom: 1.5rem; }
+.tabs { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; border-bottom: 2px solid #e4e7eb; }
+.tab {
+  background: none; border: none; padding: 0.75rem 1.25rem; cursor: pointer;
+  font-size: 0.9rem; color: #829ab1; border-bottom: 2px solid transparent; margin-bottom: -2px;
+}
+.tab.active { color: #1f7a5c; border-bottom-color: #1f7a5c; font-weight: 600; }
+.attendance-controls { display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem; }
+.attendance-controls input { padding: 0.5rem; border: 1px solid #cbd2d9; border-radius: 6px; }
+.save-message { color: #1f7a5c; font-size: 0.85rem; }
+.status-buttons { display: flex; gap: 0.4rem; }
+.status-btn {
+  border: 1px solid #cbd2d9; background: #fff; padding: 0.3rem 0.7rem; border-radius: 6px;
+  cursor: pointer; font-size: 0.8rem; text-transform: capitalize; color: #627d98;
+}
+.status-btn.selected.present { background: #1f7a5c; color: #fff; border-color: #1f7a5c; }
+.status-btn.selected.absent { background: #e12d39; color: #fff; border-color: #e12d39; }
+.status-btn.selected.late { background: #f0b429; color: #fff; border-color: #f0b429; }
+.status-btn.selected.excused { background: #627d98; color: #fff; border-color: #627d98; }
