@@ -54,22 +54,3 @@ const Login = () => {
               required
             />
           </div>
-          <button type="submit" className="auth-button" disabled={loading}>
-            {loading ? 'Signing in...' : 'Sign In'}
-          </button>
-        </form>
-        <div className="auth-demo">
-          <p>Demo accounts (password: <code>password123</code>):</p>
-          <ul>
-            <li>admin@darululoom.edu</li>
-            <li>teacher@darululoom.edu</li>
-            <li>student@darululoom.edu</li>
-            <li>parent@darululoom.edu</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  );
-};
-
-export default Login;
